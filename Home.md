@@ -18,7 +18,7 @@ The game King´s Run is similar to other board games for two players that is pla
   1. Soldiers can move in any direction and orientation, provided that they are not blocked by other pieces. The king´s movement is similar to the soldiers, with the exception that it can only advance one cell per turn. The player must move one and only one piece per turn, not being possible to refrain from playing.
   1. The player with white pieces starts the game.
 
-<img src='http://www.inf.ufrgs.br/~lslersch/lib/exe/fetch.php?media=kingsrun_4.png' height='384' width='384'><table><thead><th><img src='http://www.inf.ufrgs.br/~lslersch/lib/exe/fetch.php?media=kingsrun_5.png' height='384' width='384'> </th></thead><tbody>
+<table><tr><td><img src='http://www.inf.ufrgs.br/~lslersch/lib/exe/fetch.php?media=kingsrun_4.png' height='384' width='384'></td><td><img src='http://www.inf.ufrgs.br/~lslersch/lib/exe/fetch.php?media=kingsrun_5.png' height='384' width='384'> </th></thead><tbody>
 <tr><td>Initial disposal of the pieces in the board.                                                                 </td><td>Situations where gray pieces could be captured.                                                               </td></tr>
 <tr><td><img src='http://www.inf.ufrgs.br/~lslersch/lib/exe/fetch.php?media=kingsrun_6.png' height='384' width='384'></td><td><img src='http://www.inf.ufrgs.br/~lslersch/lib/exe/fetch.php?media=kingsrun_7.png' height='384' width='384'> </td></tr>
 <tr><td>Safe move. The gray piece will not be captured. No intention.                                                </td><td>Possible moves for a piece.                                                                                   </td></tr></tbody></table>
