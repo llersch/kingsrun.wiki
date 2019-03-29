@@ -6,7 +6,7 @@ This is the project for the course "Artificial Intelligence" at [Instituto de In
 |:------------|:-----------------------------------|
 | **Semester:** | 2011/2                             |
 | **Professor:** | [Mara Abel](http://inf.ufrgs.br/index.php?option=com_content&view=article&id=98%3Amara-abel&catid=39%3Acorpo-docente&Itemid=81) |
-| **Students:** | Éderson Vieira, John Gamboa, [Lucas Lersch](http://www.inf.ufrgs.br/~lslersch/) |
+| **Students:** | Éderson Vieira, John Gamboa, [Lucas Lersch](https://llersch.github.io/) |
 
 # Description #
 
